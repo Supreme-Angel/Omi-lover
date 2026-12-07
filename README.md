@@ -24,3 +24,4 @@ $\color{#4E4E4E}{\text{boisvert room kin }}
 
 <img src="https://github.com/Supreme-Angel/Omi-lover/blob/1233762f9ae92520c34f6d03c02eb8e3ee17d106/1000004277.jpg" alt="Alt text" width="50"> <img src="https://github.com/Supreme-Angel/Omi-lover/blob/1233762f9ae92520c34f6d03c02eb8e3ee17d106/1000004160.jpg" alt="Alt text" width="50"> ![alt text](https://github.com/Supreme-Angel/Omi-lover/blob/af8132dfd2f1c9fd309fcda66c95df4c6180ad6f/boisvert.gif)
 
+<p align="center">  <a href="https://github.com/kittinan/spotify-github-profile">    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31acp62diirqtkl4k6dcyu6j6a7q&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false&mode=light">  </a></p>
