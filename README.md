@@ -10,3 +10,8 @@
 <td width="65%" align="center">
       <img src="https://github.com/Supreme-Angel/Omi-lover/blob/be061de8cf9e730f61c6ff286311ade788a571ad/1000004279.jpg" width="100%" alt="Top Divider" />
       <br /><br />
+
+
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Redaction+20&size=28&duration=4000&pause=100&color=4E4E4E&width=435&lines=Do+you+know+what+day+it+is%3F;When+did+you+last+go+outside%3F;When+did+you+last+see+your+friends%3F;Your+family%3F)](https://git.io/typing-svg)
+      
